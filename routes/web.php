@@ -47,7 +47,7 @@ Route::middleware(['auth', 'isBuyer'])->prefix('saya')->name('buyer.')->group(fu
 
 // ===== 3. Sisi ADMIN =====
 Route::middleware(['auth', 'isAdmin'])->prefix('admin')->name('admin.')->group(function () {
-    Route::get('/', [Admin\DashboardController::class, 'index'])->name('dasboard');
+    Route::get('/', [Admin\DashboardController::class, 'index'])->name('dashboard');
 
     Route::resource('brands', Admin\BrandController::class)->except('show');
 
