@@ -35,7 +35,7 @@
 
 <div class="row g-4">
     @forelse ($cars as $car)
-        <div class="col-sm-6 col-lg-3">
+        <div class="col-sm-6 col-lg-4">
             <div class="card h-100 shadow-sm border-0">
                 <a href="{{ route('cars.show', $car) }}">
                     <img src="{{ $car->photo_url }}" class="card-img-top" alt="{{ $car->nama_lengkap }}" loading="lazy">
@@ -62,4 +62,6 @@
         </div>
     @endforelse
 </div>
+
+<div class="mt-4">{{ $cars->links() }}</div>
 @endsection
