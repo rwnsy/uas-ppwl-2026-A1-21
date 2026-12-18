@@ -3,6 +3,8 @@
 @section('title', 'Merek Mobil')
 
 @section('content')
+@include('partials.flash')
+
 <div class="d-flex justify-content-between align-items-center mb-3">
     <h3 class="mb-0">Merek Mobil</h3>
     <a href="{{ route('admin.brands.create') }}" class="btn btn-primary"><i class="bi bi-plus"></i> Tambah Merek</a>
