@@ -77,7 +77,7 @@
                     @else
                         <h5>Pesan Mobil Ini</h5>
                         @include('partials.errors')
-                        <form action="{{ route('buyer.orders.store', $car) }}" method="POST" enctype="multipart/form-data"=>
+                        <form action="{{ route('buyer.orders.store', $car) }}" method="POST" enctype="multipart/form-data">
                             @csrf
                             <div class="mb-2">
                                 <label class="form-label">No. HP / WhatsApp</label>
